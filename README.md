@@ -15,11 +15,6 @@ Sistema de gestión CRM de escritorio para gimnasios y equipos deportivos. Permi
 
 ---
 
-## Capturas de pantalla
-
-> Añade aquí capturas de la aplicación (Dashboard, Alumnos, Finanzas, Productos).
-
----
 
 ## Requisitos
 
